@@ -1,0 +1,4 @@
+{ "translations": {
+    "Only guests are allowed through this authentication mechanism" : "อนุญาตเฉพาะบัญชีผู้ใช้ชั่วคราว (Guest) เท่านั้นที่สามารถใช้งานกลไกการยืนยันตัวตนนี้ได้"
+},"pluralForm" :"nplurals=1; plural=0;"
+}
